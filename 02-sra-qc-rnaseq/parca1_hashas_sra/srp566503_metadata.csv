@@ -1,0 +1,18 @@
+BioProject,SRP,BioSample,SRX,SRR,Çeşit,Doku,Örnek Adı (SRA),Strateji,Dizileme Tipi,Cihaz,Okuma Sayısı (Spot),Toplam Baz (Gb),Sıkıştırılmış Boyut (GB),SRA Linki
+PRJNA1227149,SRP566503,SAMN46972980,SRX31654560,SRR36641137,Ofis 1 (Morfin),Gövde,stem for morphine,Bisulfite-Seq,PAIRED,HiSeq X Ten,38215361,11.46,3.59,https://www.ncbi.nlm.nih.gov/sra/SRR36641137
+PRJNA1227149,SRP566503,SAMN46972980,SRX31654561,SRR36641138,Ofis 1 (Morfin),Gövde,stem for morphine,Bisulfite-Seq,PAIRED,HiSeq X Ten,34166560,10.25,3.23,https://www.ncbi.nlm.nih.gov/sra/SRR36641138
+PRJNA1227149,SRP566503,SAMN46972980,SRX31654562,SRR36641139,Ofis 1 (Morfin),Gövde,stem for morphine,Bisulfite-Seq,PAIRED,HiSeq X Ten,42254479,12.68,3.96,https://www.ncbi.nlm.nih.gov/sra/SRR36641139
+PRJNA1227149,SRP566503,SAMN46972982,SRX31654575,SRR36641152,Ofis 96 (Kontrol),Gövde,stem for control,Bisulfite-Seq,PAIRED,HiSeq X Ten,41947087,12.58,3.96,https://www.ncbi.nlm.nih.gov/sra/SRR36641152
+PRJNA1227149,SRP566503,SAMN46972982,SRX31654576,SRR36641153,Ofis 96 (Kontrol),Gövde,stem for control,Bisulfite-Seq,PAIRED,HiSeq X Ten,38471381,11.54,3.58,https://www.ncbi.nlm.nih.gov/sra/SRR36641153
+PRJNA1227149,SRP566503,SAMN46972982,SRX27811030,SRR36641154,Ofis 96 (Kontrol),Gövde,stem for control,Bisulfite-Seq,PAIRED,HiSeq X Ten,37453458,11.24,3.49,https://www.ncbi.nlm.nih.gov/sra/SRR36641154
+PRJNA1227149,SRP566503,SAMN46972984,SRX31654572,SRR36641140,Ofis NP (Noskapin),Gövde,stem for noscapine,Bisulfite-Seq,PAIRED,HiSeq X Ten,34094788,10.23,3.19,https://www.ncbi.nlm.nih.gov/sra/SRR36641140
+PRJNA1227149,SRP566503,SAMN46972984,SRX31654573,SRR36641141,Ofis NP (Noskapin),Gövde,stem for noscapine,Bisulfite-Seq,PAIRED,HiSeq X Ten,34892821,10.47,3.23,https://www.ncbi.nlm.nih.gov/sra/SRR36641141
+PRJNA1227149,SRP566503,SAMN46972984,SRX31654574,SRR36641142,Ofis NP (Noskapin),Gövde,stem for noscapine,Bisulfite-Seq,PAIRED,HiSeq X Ten,35526436,10.66,3.3,https://www.ncbi.nlm.nih.gov/sra/SRR36641142
+PRJNA1227149,SRP566503,SAMN46972981,SRX31654563,SRR36641164,Ofis 1 (Morfin),Kapsül,capsule for morphine,Bisulfite-Seq,PAIRED,HiSeq X Ten,37624061,11.29,3.51,https://www.ncbi.nlm.nih.gov/sra/SRR36641164
+PRJNA1227149,SRP566503,SAMN46972981,SRX31654564,SRR36641166,Ofis 1 (Morfin),Kapsül,capsule for morphine,Bisulfite-Seq,PAIRED,HiSeq X Ten,35078956,10.52,3.25,https://www.ncbi.nlm.nih.gov/sra/SRR36641166
+PRJNA1227149,SRP566503,SAMN46972981,SRX31654571,SRR36641167,Ofis 1 (Morfin),Kapsül,capsule for morphine,Bisulfite-Seq,PAIRED,HiSeq X Ten,38295233,11.49,3.58,https://www.ncbi.nlm.nih.gov/sra/SRR36641167
+PRJNA1227149,SRP566503,SAMN46972983,SRX31654578,SRR36641168,Ofis 96 (Kontrol),Kapsül,capsule for control,Bisulfite-Seq,PAIRED,HiSeq X Ten,34702506,10.41,3.27,https://www.ncbi.nlm.nih.gov/sra/SRR36641168
+PRJNA1227149,SRP566503,SAMN46972983,SRX31654579,SRR36641169,Ofis 96 (Kontrol),Kapsül,capsule for control,Bisulfite-Seq,PAIRED,HiSeq X Ten,39449203,11.83,3.7,https://www.ncbi.nlm.nih.gov/sra/SRR36641169
+PRJNA1227149,SRP566503,SAMN46972983,SRX27811031,SRR36641170,Ofis 96 (Kontrol),Kapsül,capsule for control,Bisulfite-Seq,PAIRED,HiSeq X Ten,34326535,10.3,3.2,https://www.ncbi.nlm.nih.gov/sra/SRR36641170
+PRJNA1227149,SRP566503,SAMN46972985,SRX31653125,SRR36641182,Ofis NP (Noskapin),Kapsül,capsule for noscapine,Bisulfite-Seq,PAIRED,HiSeq X Ten,34056611,10.22,3.17,https://www.ncbi.nlm.nih.gov/sra/SRR36641182
+PRJNA1227149,SRP566503,SAMN46972985,SRX31653146,SRR36641183,Ofis NP (Noskapin),Kapsül,capsule for noscapine,Bisulfite-Seq,PAIRED,HiSeq X Ten,38097740,11.43,3.53,https://www.ncbi.nlm.nih.gov/sra/SRR36641183

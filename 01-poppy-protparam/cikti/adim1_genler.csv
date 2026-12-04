@@ -1,0 +1,88 @@
+LOC,gene_id,aciklama,aile,karsilastirma,yon
+LOC113291777,113291777,ABC transporter G family member 9-like,ABC,O96S_O1S,hiper
+LOC113291777,113291777,ABC transporter G family member 9-like,ABC,ONPS_O1S,hiper
+LOC113317202,113317202,ABC transporter B family member 19-like,ABC,ONPS_O1S,hipo
+LOC113347062,113347062,ABC transporter B family member 21-like,ABC,O96S_ONPS,hipo
+LOC113351095,113351095,ABC transporter E family member 2-like,ABC,O96S_ONPS,hipo
+LOC113271901,113271901,F-box protein CPR1-like,F-box,O96S_ONPS,hipo
+LOC113271942,113271942,F-box protein CPR1-like,F-box,O96S_O1S,hiper
+LOC113271991,113271991,F-box protein At5g07610-like,F-box,O96S_ONPS,hiper
+LOC113272040,113272040,F-box/kelch-repeat protein At3g23880-like,F-box,O96S_ONPS,hipo
+LOC113272200,113272200,F-box/kelch-repeat protein At1g23390-like,F-box,O96S_O1S,hipo
+LOC113272200,113272200,F-box/kelch-repeat protein At1g23390-like,F-box,O96S_ONPS,hipo
+LOC113272669,113272669,putative F-box protein At1g52490,F-box,O96S_O1S,hiper
+LOC113273568,113273568,putative F-box/FBD/LRR-repeat protein At1g78760,F-box,O96S_O1S,hipo
+LOC113273568,113273568,putative F-box/FBD/LRR-repeat protein At1g78760,F-box,ONPS_O1S,hipo
+LOC113274762,113274762,F-box/kelch-repeat protein At3g06240-like,F-box,O96S_ONPS,hiper
+LOC113279737,113279737,putative F-box protein At1g47790,F-box,O96S_O1S,hipo
+LOC113279740,113279740,F-box/LRR-repeat/kelch-repeat protein At2g27520-like,F-box,O96S_O1S,hiper
+LOC113283987,113283987,F-box protein CPR1-like,F-box,O96S_O1S,hipo
+LOC113283987,113283987,F-box protein CPR1-like,F-box,ONPS_O1S,hipo
+LOC113284044,113284044,F-box protein PP2-B10-like,F-box,O96S_ONPS,hipo
+LOC113294293,113294293,F-box/kelch-repeat protein At3g06240-like,F-box,O96S_O1S,hipo
+LOC113295950,113295950,F-box/LRR-repeat protein At5g02910-like,F-box,O96S_O1S,hipo
+LOC113296172,113296172,F-box protein At5g07610-like,F-box,O96S_O1S,hipo
+LOC113307529,113307529,F-box/kelch-repeat protein At3g06240-like,F-box,ONPS_O1S,hiper
+LOC113311786,113311786,F-box protein At3g07870-like,F-box,O96S_O1S,hipo
+LOC113311786,113311786,F-box protein At3g07870-like,F-box,O96S_ONPS,hipo
+LOC113312171,113312171,putative F-box protein At5g62660,F-box,O96S_O1S,hipo
+LOC113312171,113312171,putative F-box protein At5g62660,F-box,ONPS_O1S,hipo
+LOC113312473,113312473,F-box protein At2g16450-like,F-box,O96S_O1S,hipo
+LOC113312473,113312473,F-box protein At2g16450-like,F-box,ONPS_O1S,hipo
+LOC113312979,113312979,putative F-box protein At5g62660,F-box,O96S_O1S,hipo
+LOC113312979,113312979,putative F-box protein At5g62660,F-box,O96S_ONPS,hipo
+LOC113316751,113316751,F-box protein CPR1-like,F-box,ONPS_O1S,hiper
+LOC113318710,113318710,F-box protein At5g39450-like,F-box,O96S_O1S,hipo
+LOC113318710,113318710,F-box protein At5g39450-like,F-box,O96S_ONPS,hipo
+LOC113320604,113320604,F-box/kelch-repeat protein At3g23880-like,F-box,O96S_ONPS,hiper
+LOC113321939,113321939,F-box protein At4g18380-like,F-box,O96S_ONPS,hipo
+LOC113330019,113330019,F-box/kelch-repeat protein At1g57790-like,F-box,O96S_O1S,hipo
+LOC113330019,113330019,F-box/kelch-repeat protein At1g57790-like,F-box,O96S_ONPS,hipo
+LOC113333596,113333596,F-box only protein 13-like,F-box,O96S_ONPS,hipo
+LOC113336239,113336239,F-box protein At5g49610-like,F-box,O96S_ONPS,hipo
+LOC113336297,113336297,F-box protein At3g07870-like,F-box,O96S_O1S,hipo
+LOC113337350,113337350,F-box protein At5g07610-like,F-box,ONPS_O1S,hipo
+LOC113352665,113352665,F-box/kelch-repeat protein At1g57790-like,F-box,O96S_ONPS,hiper
+LOC113272995,113272995,cytochrome P450 86B1-like,P450,O96S_O1S,hiper
+LOC113272995,113272995,cytochrome P450 86B1-like,P450,O96S_ONPS,hiper
+LOC113290212,113290212,cytochrome P450 CYP82D47-like,P450,ONPS_O1S,hipo
+LOC113329429,113329429,cytochrome P450 71A1-like,P450,O96S_O1S,hipo
+LOC113329429,113329429,cytochrome P450 71A1-like,P450,ONPS_O1S,hipo
+LOC113329468,113329468,cytochrome P450 71A1-like,P450,O96S_O1S,hiper
+LOC113329468,113329468,cytochrome P450 71A1-like,P450,ONPS_O1S,hiper
+LOC113329730,113329730,cytochrome P450 CYP82H23-like,P450,O96S_O1S,hipo
+LOC113329730,113329730,cytochrome P450 CYP82H23-like,P450,O96S_ONPS,hipo
+LOC113346947,113346947,cytochrome P450 81D11-like,P450,O96S_O1S,hipo
+LOC113346947,113346947,cytochrome P450 81D11-like,P450,ONPS_O1S,hipo
+LOC113360722,113360722,cytochrome P450 71A1-like,P450,O96S_O1S,hipo
+LOC113271428,113271428,"pentatricopeptide repeat-containing protein DOT4, chloroplastic-like",PPR,O96S_ONPS,hipo
+LOC113271428,113271428,"pentatricopeptide repeat-containing protein DOT4, chloroplastic-like",PPR,ONPS_O1S,hipo
+LOC113279338,113279338,"pentatricopeptide repeat-containing protein At4g32450, mitochondrial-like",PPR,O96S_ONPS,hiper
+LOC113283769,113283769,"pentatricopeptide repeat-containing protein At3g22470, mitochondrial-like",PPR,O96S_O1S,hipo
+LOC113283769,113283769,"pentatricopeptide repeat-containing protein At3g22470, mitochondrial-like",PPR,O96S_ONPS,hipo
+LOC113288363,113288363,"pentatricopeptide repeat-containing protein At1g63130, mitochondrial-like",PPR,O96S_O1S,hiper
+LOC113293402,113293402,"pentatricopeptide repeat-containing protein At1g05750, chloroplastic-like",PPR,O96S_ONPS,hipo
+LOC113300589,113300589,"putative pentatricopeptide repeat-containing protein At1g12700, mitochondrial",PPR,O96S_O1S,hipo
+LOC113302192,113302192,"pentatricopeptide repeat-containing protein DOT4, chloroplastic-like",PPR,ONPS_O1S,hipo
+LOC113310577,113310577,"pentatricopeptide repeat-containing protein At5g57250, mitochondrial-like",PPR,O96S_O1S,hipo
+LOC113310648,113310648,pentatricopeptide repeat-containing protein At2g33680-like,PPR,O96S_ONPS,hiper
+LOC113322656,113322656,pentatricopeptide repeat-containing protein At4g21065-like,PPR,ONPS_O1S,hipo
+LOC113325154,113325154,"pentatricopeptide repeat-containing protein At1g71060, mitochondrial-like",PPR,ONPS_O1S,hiper
+LOC113325270,113325270,"pentatricopeptide repeat-containing protein At1g08070, chloroplastic-like",PPR,O96S_ONPS,hipo
+LOC113343469,113343469,"pentatricopeptide repeat-containing protein At3g53700, chloroplastic-like",PPR,O96S_ONPS,hiper
+LOC113343469,113343469,"pentatricopeptide repeat-containing protein At3g53700, chloroplastic-like",PPR,ONPS_O1S,hipo
+LOC113347925,113347925,pentatricopeptide repeat-containing protein At2g16880-like,PPR,O96S_ONPS,hipo
+LOC113349450,113349450,pentatricopeptide repeat-containing protein At2g16880-like,PPR,O96S_O1S,hipo
+LOC113349450,113349450,pentatricopeptide repeat-containing protein At2g16880-like,PPR,ONPS_O1S,hipo
+LOC113349912,113349912,pentatricopeptide repeat-containing protein At1g08610-like,PPR,O96S_O1S,hipo
+LOC113349912,113349912,pentatricopeptide repeat-containing protein At1g08610-like,PPR,O96S_O1S,hiper
+LOC113350478,113350478,"pentatricopeptide repeat-containing protein At4g19440, chloroplastic-like",PPR,O96S_ONPS,hiper
+LOC113351180,113351180,putative pentatricopeptide repeat-containing protein At1g17630,PPR,O96S_ONPS,hiper
+LOC113359909,113359909,"pentatricopeptide repeat-containing protein At1g12300, mitochondrial-like",PPR,O96S_ONPS,hipo
+LOC113360501,113360501,"pentatricopeptide repeat-containing protein At3g22470, mitochondrial-like",PPR,O96S_O1S,hipo
+LOC113360501,113360501,"pentatricopeptide repeat-containing protein At3g22470, mitochondrial-like",PPR,O96S_ONPS,hipo
+LOC113314225,113314225,probable WRKY transcription factor 70,WRKY,O96S_ONPS,hipo
+LOC113323438,113323438,probable WRKY transcription factor 70,WRKY,O96S_O1S,hipo
+LOC113323438,113323438,probable WRKY transcription factor 70,WRKY,O96S_ONPS,hipo
+LOC113362016,113362016,WRKY transcription factor 22-like,WRKY,O96S_ONPS,hiper
+LOC113362016,113362016,WRKY transcription factor 22-like,WRKY,ONPS_O1S,hipo

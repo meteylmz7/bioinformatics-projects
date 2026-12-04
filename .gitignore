@@ -1,0 +1,58 @@
+# Python sanal ortamlar ve önbellek
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Ortam değişkenleri ve gizli dosyalar
+.env
+.env.*
+
+# Harici biyoinformatik araçları ve ikili dosyalar
+tools/
+
+# Büyük ham/ara dizileme verileri ve indeksler
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sra
+*.bam
+*.bam.bai
+*.sam
+*.cram
+*.fa
+*.fa.gz
+*.fasta
+*.fasta.gz
+*.fna
+*.fna.gz
+*.gtf
+*.gtf.gz
+*.gff
+*.gff3
+*.vcf
+*.vcf.gz
+
+# Proje ara çıktı klasörleri
+data/
+referans/
+ham_fastq/
+temiz_fastq/
+salmon_quant/
+qc_rapor/
+
+# Log, geçici ve ofis geçici dosyaları
+*.log
+*.tmp
+*.docx
+~$*
+
+# IDE ve işletim sistemi dosyaları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
